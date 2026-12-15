@@ -279,7 +279,6 @@ ls -l /srv/fileshare
 Si el archivo aparece, la configuración es correcta.
 
 
-
 ### Resultado esperado
 
 Al finalizar la práctica tendrás:
